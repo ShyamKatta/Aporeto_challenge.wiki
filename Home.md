@@ -17,11 +17,11 @@ Welcome to the Aporeto_challenge wiki!
 * create a repository
 
 ## Implementation
-**Front-end** - A user request is served through Ajax call to the API - http://contrib.us-east-2.elasticbeanstalk.com/MyGitContributionsAPI?uname={Github Username}
-**The API call** - A nodejs script running on the back-end will listen to the requests, handles the request and services the response by interacting with required python script
-**Backend** - The server side script running on ExpressJS manages the requests to API calls and requests from client
-**Python script** - The python script will be invoked by NodeJS script with required parameters and will fetch the contributions using several API calls to Github
-**Fetch contributions** - Fetch all the entities that sum up the contributions through the corresponding API calls and beware of excluding contributions to forked repositories
+**Front-end** - A user request is served through Ajax call to the API - http://contrib.us-east-2.elasticbeanstalk.com/MyGitContributionsAPI?uname={Github Username} <br/>
+**The API call** - A nodejs script running on the back-end will listen to the requests, handles the request and services the response by interacting with required python script <br/>
+**Backend** - The server side script running on ExpressJS manages the requests to API calls and requests from client<br/>
+**Python script** - The python script will be invoked by NodeJS script with required parameters and will fetch the contributions using several API calls to Github <br/>
+**Fetch contributions** - Fetch all the entities that sum up the contributions through the corresponding API calls and beware of excluding contributions to forked repositories<br/>
 **Useful API calls** - There are several other approaches, for instance, using the search API
 * [developer.github.com/v3/issues](developer.github.com/v3/issues)
 * [developer.github.com/v3/repos/#list-user-repositories](developer.github.com/v3/repos/#list-user-repositories)
