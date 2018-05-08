@@ -17,7 +17,7 @@ Welcome to the Aporeto_challenge wiki!
 * create a repository
 
 ## Implementation
-**Front-end** - A user request is served through Ajax call to the API - http://contrib.us-east-2.elasticbeanstalk.com/MyGitContributionsAPI?uname={Github Username} <br/>
+**Front-end** - A user request is served through Ajax call to the API - http://contrib.us-east-2.elasticbeanstalk.com/MyGitContributionsAPI?uname={Github_Username} <br/>
 **The API call** - A nodejs script running on the back-end will listen to the requests, handles the request and services the response by interacting with required python script <br/>
 **Backend** - The server side script running on ExpressJS manages the requests to API calls and requests from client<br/>
 **Python script** - The python script will be invoked by NodeJS script with required parameters and will fetch the contributions using several API calls to Github <br/>
