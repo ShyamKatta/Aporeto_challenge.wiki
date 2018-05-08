@@ -31,8 +31,29 @@ Welcome to the Aporeto_challenge wiki!
 * [developer.github.com/v3/repos/forks](developer.github.com/v3/repos/forks)
 
 # ScreenShots
-**UI**
+`User Interface`
+***
+![Home Page](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/Home_page.PNG)
 
+`Contribution Array - Hover on any index to get the detailed list of contribution`
+***
+![contribution array](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/contribution_array.png)
+
+`Contribution in date range`
+***
+![Contribution_date_range](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/contribution_date_range.PNG)
+
+`Serving AJAX call`
+***
+![Ajax_loading](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/Loading.PNG)
+
+`Deployment`
+***
+![AWS_deployement](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/Aws_deployement.PNG)
+
+`Unit Tests`
+***
+![Unit_test](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/Mocha_unit_test.PNG)
 
 # **Key Points**
 * All the contributions except create a repository will be counted for only [Standalone](https://help.github.com/articles/why-are-my-contributions-not-showing-up-on-my-profile/) repositories, not forked ones
