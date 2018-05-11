@@ -30,10 +30,18 @@ Welcome to the Aporeto_challenge wiki!
 * [developer.github.com/v3/repos/commits](developer.github.com/v3/repos/commits)
 * [developer.github.com/v3/repos/forks](developer.github.com/v3/repos/forks)
 
+## Recommended usage and Technical flow
+A user needs to authorize "git-contribution" application with access to his repositories. On successful approval, user gets a chance to enter a git hub user id and date(optional). If user enters his/her GitHub user id, user would be able to see all his/her contributions including private repositories. If a user tries to check contributions for different user, the queried user's public contributions will be displayed.
+However, the access token is not stored in any session/ database. Instead, generated from access code. The access code is prone to expire soon, so it is **_recommended to navigate from home page_** for complete contributions of self. Else, public contributions will be shown upon token expiry.
+
 # ScreenShots
 `User Interface`
 ***
-![Home Page](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/Home_page.PNG)
+![home page](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/Home_page_new.png)
+
+`Allow access to Github Oauth application - keep an eye on type of access you are granting`
+***
+![authorization](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/Authorization.png)
 
 `Contribution Array - Hover on any index to get the detailed list of contribution`
 ***
@@ -42,6 +50,10 @@ Welcome to the Aporeto_challenge wiki!
 `Contribution in date range`
 ***
 ![Contribution_date_range](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/contribution_date_range.PNG)
+
+`Revoke access - if skeptical`
+***
+![Revoke OAuth](https://github.com/ShyamKatta/Aporeto_challenge/blob/master/Images/Revoke_Oauth_access.png)
 
 `Serving AJAX call`
 ***
