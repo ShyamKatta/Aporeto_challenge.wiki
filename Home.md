@@ -1,7 +1,7 @@
 Welcome to the Aporeto_challenge wiki!
 
 # Deployed application link 
- [http://contrib.us-east-2.elasticbeanstalk.com/](http://contrib.us-east-2.elasticbeanstalk.com/)
+ [http://git-contribution.us-east-2.elasticbeanstalk.com/](http://git-contribution.us-east-2.elasticbeanstalk.com/)
 
 # Problem Statement
 
